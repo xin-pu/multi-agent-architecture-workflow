@@ -2,7 +2,7 @@
 name: multi-agent-architecture-workflow
 description: Coordinate multi-agent software work with explicit roles, decision gates, evidence-based acceptance, and controlled iteration. Use when planning, delegating, reviewing, or sequencing work across architecture, design, development, quality, and knowledge roles.
 metadata:
-  version: 0.2.1
+  version: 0.2.2
 ---
 
 # Multi-agent architecture workflow
@@ -49,6 +49,11 @@ Read only the adapter relevant to the current project or technology. Adapters co
 - [Decision gates](references/decision-gates.md)
 - [Evidence and acceptance](references/evidence-and-acceptance.md)
 - [Implementation readiness](references/implementation-readiness.md)
+- [Agent reply protocol](references/agent-reply-protocol.md)
 - [WPF/XAML conventions](references/wpf-xaml-conventions.md)
+
+## Agent reply protocol
+
+For review or decision requests, require four fields: conclusion, evidence checked, residual issues, and recommended next action. Treat transport/status notices separately from the agent's actual answer. If a status says a turn ended without an answer, read the source conversation or response receipt before retrying; do not infer that no conclusion exists. On retry, ask only for missing fields and avoid duplicating completed work.
 - [Role playbooks](references/role-playbooks.md)
 - [OpenTest adapter](references/project-adapters/opentest.md)

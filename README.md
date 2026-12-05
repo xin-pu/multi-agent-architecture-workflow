@@ -50,7 +50,7 @@ references/project-adapters/<project>.md
 
 ## 版本策略
 
-当前版本为 `v0.2.1`。稳定规则变更通过 Git 提交并打 tag：
+当前版本为 `v0.2.2`。稳定规则变更通过 Git 提交并打 tag：
 
 ```text
 v0.1.x 规则措辞、模板或非破坏性补充
