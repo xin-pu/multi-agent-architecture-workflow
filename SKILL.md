@@ -2,7 +2,7 @@
 name: multi-agent-architecture-workflow
 description: Coordinate multi-agent software work with explicit roles, decision gates, evidence-based acceptance, and controlled iteration. Use when planning, delegating, reviewing, or sequencing work across architecture, design, development, quality, and knowledge roles.
 metadata:
-  version: 0.2.0
+  version: 0.2.1
 ---
 
 # Multi-agent architecture workflow
@@ -18,6 +18,12 @@ Use this skill to keep a multi-agent engineering effort coherent without turning
 5. Keep one primary line of work when concurrent changes could overlap. Stop and coordinate before two agents edit the same files or contract.
 6. Report verified facts with evidence, distinguish assumptions, and list risks separately. Never describe unverified progress as complete.
 7. Keep transient commits, workers, waits, and current status in the project tracker. Keep only stable process rules, accepted decisions, and durable baselines in long-term memory.
+
+## Readiness and gates
+
+Before dispatching implementation, create an implementation-ready brief containing confirmed scope and exclusions, every implementation-affecting decision, file/contract boundaries, dependencies, commands, evidence requirements, and forbidden changes. If implementation reveals a missing decision, return to the decision gate instead of guessing.
+
+Use four explicit gates: design baseline, owner decision, implementation, and independent review. A work item is `In progress` only while an agent is executing; use `Needs you` for an owner decision and `Waiting` for CI, environment, or an external response. Do not leave an item `In progress` with no active work.
 
 ## Role boundaries
 
@@ -42,6 +48,7 @@ Read only the adapter relevant to the current project or technology. Adapters co
 - [Adapter template](references/project-adapter-template.md)
 - [Decision gates](references/decision-gates.md)
 - [Evidence and acceptance](references/evidence-and-acceptance.md)
+- [Implementation readiness](references/implementation-readiness.md)
 - [WPF/XAML conventions](references/wpf-xaml-conventions.md)
 - [Role playbooks](references/role-playbooks.md)
 - [OpenTest adapter](references/project-adapters/opentest.md)
