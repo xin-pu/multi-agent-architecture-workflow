@@ -2,7 +2,7 @@
 name: multi-agent-architecture-workflow
 description: Coordinate multi-agent software work with explicit roles, decision gates, evidence-based acceptance, and controlled iteration. Use when planning, delegating, reviewing, or sequencing work across architecture, design, development, quality, and knowledge roles.
 metadata:
-  version: 0.1.0
+  version: 0.2.0
 ---
 
 # Multi-agent architecture workflow
@@ -43,3 +43,5 @@ Read only the adapter relevant to the current project or technology. Adapters co
 - [Decision gates](references/decision-gates.md)
 - [Evidence and acceptance](references/evidence-and-acceptance.md)
 - [WPF/XAML conventions](references/wpf-xaml-conventions.md)
+- [Role playbooks](references/role-playbooks.md)
+- [OpenTest adapter](references/project-adapters/opentest.md)
